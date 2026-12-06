@@ -36,7 +36,7 @@ Observability  │ Cloud Monitoring · Prometheus · Grafana · Datadog · Cloud
 ### Background & Research
 
 - **15+ years** across B2B SaaS, Tier-1 European enterprise SRE (**Globant**), multi-cloud architecture & leadership (**Tactech**), fintech (**Neat**), enterprise retail & hybrid K8s (**Falabella Group**), genomics cloud automation, GIS platforms, and national regulatory systems (**SEC**).
-- **Computer Engineer** (*Ingeniería Civil en Informática*), **Universidad de Santiago de Chile (USACH)** — Published undergraduate thesis at **LAI2B**: [*Multi-Objective Clustering Method for Gene Expression Data Analysis*](https://lai2b.diinf.usach.cl/publications/metodo-de-clustering-multi-objetivo-para-el-analisis-de-datos-de-expresion-genica/) (Pareto fronts & parameter tuning).
+- **Computer Engineer** (*Ingeniería Civil en Informática*), **Universidad de Santiago de Chile (USACH)** — Published thesis in the official USACH Repository: [*Multi-Objective Clustering Method for Gene Expression Data Analysis* (Full PDF, 2018)](https://repositorio.usach.cl/discovery/delivery/56USACH_INST:REPOSITORIO/1226587900006116) · [Official USACH Record](https://repositorio.usach.cl/permalink/56USACH_INST/p6m9oe/alma991885523806116).
 - **Certifications:** AWS Certified Cloud Practitioner · AWS Academy Accredited Educator · Microsoft Certified: Azure Administrator (AZ-104, 2020–2022).
 
 ---
