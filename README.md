@@ -1,6 +1,6 @@
 # Hi, I'm Ana Villagrán Ibarra 👋
 
-**Production-Grade Agentic AI, Cloud SRE & Data Architect** · **Founding Engineering Lead** · **CS Lecturer**  
+**Production-Grade Agentic AI, Cloud SRE & Data Architect** · **Founding Engineering Lead**  
 📍 Santiago, Chile · 🌐 Bilingual (Spanish / English) · 15+ years building mission-critical distributed systems
 
 [![Website](https://img.shields.io/badge/Portfolio-karivillagran.github.io-0B2545?style=flat-square&logo=googlechrome&logoColor=white)](https://karivillagran.github.io/)
@@ -17,7 +17,7 @@ I focus on taking **Agentic AI, Data Platforms, and Cloud Systems** from prototy
 - **Agentic AI & MCP in Production:** Multi-agent orchestration (NestJS, Python, LangChain, Google ADK, Gemini / OpenAI / Claude), secure multi-tenant **Model Context Protocol (MCP)** servers with **OAuth 2.1 + PKCE**, asynchronous turn buffering/concurrency, multimodal OCR/Vision pipelines, and production evals.
 - **Cloud Infrastructure & 24/7 SRE:** Multi-cloud architecture (**GCP, AWS, Azure**), **Kubernetes** (GKE, EKS, RKE), **Terraform / Terragrunt**, keyless CI/CD (GitHub Actions + WIF), PostgreSQL internals & production forensics, observability (Prometheus, Grafana, Datadog, Cloud Monitoring).
 - **Cloud Data Platforms & BI-as-Code:** Real-time CDC (**Datastream** over PSC → **BigQuery**), incremental **dbt** Medallion architectures (Silver/Gold), declarative **Apache Superset BI-as-Code**, and closed-form statistical modeling (Empirical Bayes Gamma-Poisson, Kaplan-Meier survival).
-- **Engineering Governance & Teaching:** Spec-Driven Development, architectural guardrails (ADRs & PostgreSQL Row-Level Security), and part-time **Computer Science Lecturer at Duoc UC** (former TA in Databases & Computation Theory at **USACH**).
+- **Engineering Governance & Teaching:** Spec-Driven Development, architectural guardrails (ADRs & PostgreSQL Row-Level Security), and former part-time **Computer Science Lecturer at Duoc UC** (Mar 2024 – Jul 2025; former TA in Databases & Computation Theory at **USACH**).
 
 ---
 
